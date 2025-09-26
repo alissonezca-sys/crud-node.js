@@ -1,0 +1,15 @@
+{
+  "name": "crud-node",
+  "version": "1.0.0",
+  "description": "Crud en Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev":"nodemon index.js"
+  },
+  "author": "Alisson",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
